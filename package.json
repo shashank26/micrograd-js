@@ -1,0 +1,17 @@
+{
+  "name": "micrograd",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsc && node dist/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "treeify": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/treeify": "^1.0.3"
+  }
+}

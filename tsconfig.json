@@ -1,0 +1,11 @@
+{
+  "include": ["./src/*"],
+  "compilerOptions": {
+    "outDir": "dist",
+    "lib": ["ES2024", "DOM"],
+    "target": "es2015",
+    "moduleResolution": "node",
+    "module": "commonjs"
+    // "esModuleInterop": true
+  }
+}
